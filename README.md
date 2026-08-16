@@ -26,5 +26,5 @@ Bump `<Version>` in `Amphion.csproj`, then:
 
 ```sh
 dotnet build -c Release
-"/Applications/Rhino 8.app/Contents/Resources/bin/yak" push bin/Release/net7.0/Amphion-*.yak
+"/Applications/Rhino 8.app/Contents/Resources/bin/yak" push bin/Release/amphion-*.yak
 ```
