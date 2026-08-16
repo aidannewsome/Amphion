@@ -15,7 +15,7 @@
   
   <PropertyGroup>
     <!-- Specifies information for Assembly and Yak -->
-    <Version>0.1.0-beta.1</Version>
+    <Version>0.2.0</Version>
     <Title>Amphion</Title>
     <Company>Aidan Newsome</Company>
     <Description>Amphion is a set of tools that speed up your Rhino workflow.</Description>
