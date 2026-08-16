@@ -1,6 +1,10 @@
 # Amphion
 
-My personal tools for Rhino, published on the [package manager](https://www.rhino3d.com/features/package-manager/) as `Amphion`.
+My personal tools for Rhino.
+
+## Install
+
+In Rhino, run `_PackageManager`, search for `Amphion`, install. Updates arrive through the same window.
 
 ## Tools
 
@@ -8,7 +12,7 @@ My personal tools for Rhino, published on the [package manager](https://www.rhin
 
 ## Try it
 
-`examples/` holds a sample aerial of Zürich with its world file, the pair `GeoRef` works on:
+`examples/` holds a sample aerial of Zürich and its world file:
 
 ```
 examples/
