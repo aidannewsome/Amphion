@@ -1,6 +1,7 @@
 ﻿<Project Sdk="Microsoft.NET.Sdk">
 	
   <PropertyGroup>
+    <PackageLicenseExpression>MIT</PackageLicenseExpression>
     <!-- Select the framework(s) you wish to target.
         Rhino 6: net45
         Rhino 7: net48
