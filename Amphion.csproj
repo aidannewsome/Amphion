@@ -48,7 +48,7 @@
     <WriteLinesToFile
       File="$(OutputPath)manifest.yml"
       Overwrite="true"
-      Lines="name: $(Title);version: $(Version);authors:;- $(Company);description: $(Description);url: https://github.com/aidannewsome/Amphion;icon: icon.png;keywords:;- georeference;- orthoimage;- orthophoto;- GIS;- projection;- geotiff"
+      Lines="name: $(Title);version: $(Version);authors:;- $(Company);description: $(Description);url: https://github.com/aidannewsome/amphion;icon: icon.png;keywords:;- georeference;- orthoimage;- orthophoto;- GIS;- projection;- geotiff"
       Condition="$(BuildYakPackage) == 'True'" />
     <Copy SourceFiles="EmbeddedResources/icon.png" DestinationFolder="$(OutputPath)" Condition="$(BuildYakPackage) == 'True'" />
     <Exec Command="&quot;$(YakExecutable)&quot; build" WorkingDirectory="$(OutputPath)" Condition="$(BuildYakPackage) == 'True'" />
